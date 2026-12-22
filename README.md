@@ -1,5 +1,8 @@
 # cdh-gui-vue
 
+##Projects using GUITemplate
+### norfam-frontend
+
 ## Project setup
 ```
 yarn install
