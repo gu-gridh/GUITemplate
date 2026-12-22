@@ -1,7 +1,9 @@
 # cdh-gui-vue
 
-##Projects using GUITemplate
+## Projects using GUITemplate
 ### norfam-frontend
+
+-----------------------------------------------------
 
 ## Project setup
 ```
