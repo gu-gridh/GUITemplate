@@ -21,7 +21,7 @@ footer {
   color: white;
   margin-top: 130px;
   padding: 20px 65px 30px;
-  min-height: 120px;
+  min-height: 40px;
 }
 
 footer .cdh-logo {

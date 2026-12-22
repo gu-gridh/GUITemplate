@@ -1,7 +1,8 @@
 <template>
   <div class="cdh-logo">
-    Centre<br /><span class="cdh-logo-cursive">for </span>Digital
-    <br />Humanities
+    <a href="https://dh.gu.se">
+      GRIDH
+    </a>
   </div>
 </template>
 
@@ -19,7 +20,7 @@ export default {
   font-weight: 100;
   font-style: normal;
   /* Font size relative to parent */
-  font-size: 2.5em;
+  font-size: 3em;
   line-height: 0.8;
   font-family: "Barlow Condensed", sans-serif;
 }
